@@ -1587,7 +1587,7 @@ zabbix_export:
               value: application/json
           steps:
             - name: 'Check Token Validity'
-              url: '{$XOA.URL}/rest/v0'
+              url: '{$XOA.URL}/rest/v0/pools'
               status_codes: '200'
       tags:
         - tag: component
