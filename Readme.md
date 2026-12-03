@@ -18,6 +18,8 @@ This template has been tested on:
 - Zabbix 6.0
 - Zabbix 7.0
 
+Imported the 7.0 to 8.0 and exported it. First test show no issues.
+
 ## Author
 
 Thorsten Liepert
